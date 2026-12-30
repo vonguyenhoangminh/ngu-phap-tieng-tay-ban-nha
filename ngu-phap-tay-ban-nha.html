@@ -1,0 +1,125 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ngữ pháp tiếng Tây Ban Nha</title>
+<meta name="claude:search" content="Web tự học ngữ pháp tiếng Tây Ban Nha cho người Việt mới bắt đầu. Có trang lộ trình và tiến độ, bài học chia ba phần với bài giảng dạng slide, ví dụ có phát âm, bài tập và chấm sao.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f8fd;--card:#fff;--ink:#18243a;--mut:#647089;--blue:#2457d6;--line:#e1e7f1;--tint:#eaf1ff;--ok:#e3f5e6;--no:#fde5e2;--todo:#fff6e3;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Be Vietnam Pro',system-ui,sans-serif}
+header{display:flex;gap:16px;align-items:center;background:var(--card);border-bottom:1px solid var(--line);padding:12px 20px}header b{font-size:1.2rem;color:var(--blue)}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer;text-align:left}button:disabled{opacity:.5;cursor:default}
+.pri{background:var(--blue);color:var(--card);border-color:var(--blue)}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;padding:20px;max-width:1200px;margin:auto}.wrap.les{grid-template-columns:280px minmax(0,1fr)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;align-self:start}h1,h2{line-height:1.35;margin:0 0 12px}h1{font-size:1.5rem}h2{font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.card{min-height:150px;background:var(--todo);display:flex;flex-direction:column;gap:8px;justify-content:space-between}.card.done{background:var(--ok)}
+.bar{height:12px;background:var(--line);border-radius:9px;margin:8px 0}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}
+.sec{display:block;width:100%;margin:8px 0}.sec.cur{background:var(--tint);border-color:var(--blue)}.star{color:#f2a900;letter-spacing:3px}small{color:var(--mut)}
+.slide{background:#0d1324;color:#fff;border-radius:14px;padding:28px;min-height:280px;font-size:1.15rem}.slide td{padding:6px 18px 6px 0;border-bottom:1px solid #344}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:14px 0}
+.opt{margin:4px 6px 4px 0}.ok{background:var(--ok);opacity:1!important}.no{background:var(--no);opacity:1!important}input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+@media(max-width:800px){.wrap,.wrap.les{grid-template-columns:1fr;padding:12px}.slide{padding:18px}}
+header{background:#1f5fd0;border-bottom:5px solid #ffd23f}header b{color:#fff;font-size:1.2rem}header button{background:#ffd23f;color:#18243a;border:0;font-weight:600}
+.pri{background:#1f5fd0;color:#fff}.bar i{background:#ffd23f}.card{background:var(--card);border:2px solid #ffd23f}
+.coach{display:flex;gap:12px;align-items:center;margin:8px 0}.coach svg{width:76px;flex:none}.bubble{background:var(--todo);border:2px solid #ffd23f;border-radius:16px;padding:10px 14px}
+.step{border-top:2px dashed var(--line);padding-top:18px;margin-top:18px}details{background:var(--tint);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1f3d63;--mut:#5f6f86;--blue:#234a8a;--line:#dbe8f8;--tint:#dbe8f8;--todo:#fdf1cc}
+body{background:linear-gradient(135deg,#dbe8f8,#f7f6f2 35%,#f7f6f2 70%,#fbeec4) fixed}
+header{background:#dbe8f8;border-bottom:5px solid #f8d77f}header b{color:#1f3d63}header button{background:#1f3d63;color:#fff}
+.bar i,.card{border-color:#f8d77f}.bar i{background:#f2b84b}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:12px 0}
+.tile{text-align:center;background:#eef4fd;border:2px solid #dbe8f8}.tile.f{background:#fef6da;border-color:#f8d77f}.tile span{display:block;font-size:3rem;line-height:1.3}.tile b,.tile small{display:block}
+.vis{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.vis div{flex:1;min-width:180px;border-radius:16px;padding:16px;text-align:center;background:#dbe8f8;font-size:1.15rem}.vis div:nth-child(2n){background:#fdf1cc}.vis big{display:block;font-size:2.4rem}
+.num{display:inline-block;background:#f8d77f;border-radius:99px;width:34px;text-align:center;margin-right:8px}
+</style></head><body><header><button id="home">Lộ trình</button><b>Ngữ pháp Español</b></header><div id="app" class="wrap"></div><script>
+const TITLES="Danh từ giống đực và giống cái|Danh từ số ít và số nhiều|Mạo từ xác định|Mạo từ không xác định|Phân biệt hai loại mạo từ|Tính từ miêu tả|Từ chỉ định|Từ sở hữu|Từ bất định (1)|Từ bất định (2)|Đại từ chủ ngữ|Từ nghi vấn (1)|Từ nghi vấn (2)|Từ cảm thán|Ser và estar|Tener và haber|Thì hiện tại (1)|Thì hiện tại (2)|Đại từ se|Trạng từ tần suất|Tân ngữ trực tiếp|Tân ngữ gián tiếp|Kết hợp hai tân ngữ|Gustar và động từ tương tự|So sánh tính từ, trạng từ|So sánh danh từ, động từ|Động từ nguyên thể|Gerundio|Cấu trúc vô nhân xưng|Hiện tại hoàn thành|Quá khứ đơn (1)|Quá khứ đơn (2)|Quá khứ chưa hoàn thành|Phân biệt hai thì quá khứ|Quá khứ hoàn thành|Tương lai đơn|Tương lai hoàn thành|Mệnh lệnh khẳng định|Mệnh lệnh phủ định|Mệnh lệnh đi với đại từ".split("|");
+// [giải thích, [ví dụ, nghĩa]..., câu hỏi: [hỏi, đúng, sai, sai]]
+const L=[
+["Mọi danh từ đều là giống đực (el) hoặc giống cái (la). Đuôi -o thường là giống đực, đuôi -a thường là giống cái. Đuôi -ción, -sión, -dad là giống cái. Ngoại lệ hay gặp: el día, el mapa, la mano, la foto.",
+[["el perro","con chó"],["la ventana","cửa sổ"],["la ciudad","thành phố"],["el día","ngày"]],
+[["___ ventana","la","el","los"],["___ mapa","el","la","las"],["___ canción (bài hát)","la","el","los"],["Giống cái của «el niño»","la niña","la niño","el niña"]]],
+["Tận cùng là nguyên âm: thêm -s. Tận cùng là phụ âm: thêm -es. Đuôi -z đổi thành -ces. Một số từ đổi dấu trọng âm, ví dụ canción → canciones.",
+[["los perros","những con chó"],["las ciudades","những thành phố"],["los peces","những con cá"],["las canciones","những bài hát"]],
+[["Số nhiều của «flor»","flores","flors","flor"],["Số nhiều của «voz»","voces","vozes","vozs"],["Số nhiều của «mesa»","mesas","mesaes","mesa"],["Số nhiều của «mes» (tháng)","meses","mes","mess"]]],
+["Mạo từ xác định dùng cho người, vật đã biết: el, la, los, las. Danh từ giống cái bắt đầu bằng a hoặc ha có trọng âm dùng «el» ở số ít: el agua, nhưng las aguas.",
+[["el coche","chiếc xe"],["las casas","những ngôi nhà"],["el agua fría","nước lạnh"]],
+[["___ libros","los","las","el"],["___ agua","el","la","los"],["___ mesas","las","los","la"],["___ profesora","la","el","las"]]],
+["Mạo từ không xác định nghĩa là «một» hoặc «vài»: un, una, unos, unas.",
+[["un libro","một cuốn sách"],["una amiga","một người bạn (nữ)"],["unas flores","vài bông hoa"]],
+[["___ casa","una","un","unos"],["___ días","unos","unas","un"],["___ problema","un","una","unas"],["___ fotos","unas","unos","una"]]],
+["Nhắc đến lần đầu hoặc chưa xác định: un/una. Đã biết rõ: el/la. Sau «hay» (có) thường dùng un/una.",
+[["Hay un gato.","Có một con mèo."],["El gato es negro.","Con mèo ấy màu đen."]],
+[["Hay ___ banco cerca.","un","el","la"],["___ sol brilla.","El","Un","Una"],["Tengo un perro. ___ perro es pequeño.","El","Un","La"],["En la mesa hay ___ manzana.","una","la","el"]]],
+["Tính từ thường đứng sau danh từ và hợp giống, số với danh từ. Đuôi -o đổi thành -a ở giống cái. Nhiều tính từ đuôi -e hoặc phụ âm giữ nguyên cho hai giống.",
+[["un coche rojo","một chiếc xe đỏ"],["una casa blanca","một ngôi nhà trắng"],["unos chicos inteligentes","vài cậu bé thông minh"]],
+[["una falda ___","roja","rojo","rojas"],["unos libros ___","nuevos","nuevas","nuevo"],["una niña ___","alegre","alegra","alegres"],["las camisas ___","blancas","blancos","blanca"]]],
+["Gần người nói: este, esta, estos, estas. Gần người nghe: ese, esa, esos, esas. Xa cả hai: aquel, aquella, aquellos, aquellas.",
+[["este libro","cuốn sách này"],["esa silla","cái ghế đó"],["aquellas montañas","những ngọn núi đằng kia"]],
+[["___ casa (này)","esta","este","estos"],["___ zapatos (này)","estos","estas","este"],["___ chica (đó)","esa","ese","esos"],["___ árbol (đằng kia)","aquel","aquella","aquellos"]]],
+["Đứng trước danh từ: mi (của tôi), tu (của bạn), su (của anh ấy, cô ấy, họ, ngài), nuestro/a, vuestro/a. Thêm -s khi vật sở hữu ở số nhiều.",
+[["mi madre","mẹ tôi"],["tus amigos","các bạn của bạn"],["nuestra casa","nhà của chúng tôi"]],
+[["___ padres (của tôi)","mis","mi","me"],["___ escuela (của chúng tôi)","nuestra","nuestro","nuestras"],["___ hermano (của bạn)","tu","tus","tú"],["___ libros (của anh ấy)","sus","su","suyo"]]]];
+
+// Bài giảng chi tiết: [tiêu đề slide, lời giảng, [từ, nghĩa]...]
+const MORE={0:{s:[
+["Giống của danh từ là gì?","Mỗi danh từ có giống ngữ pháp. Hãy học từ kèm mạo từ: el (đực), la (cái).",["el libro","cuốn sách"],["la mesa","cái bàn"]],
+["Đuôi -o và -a","Phần lớn từ đuôi -o là giống đực, đuôi -a là giống cái.",["el vaso","cái cốc"],["la cama","cái giường"]],
+["Ngoại lệ cần thuộc","Đuôi không phải lúc nào cũng quyết định giống.",["el día","ngày"],["el problema","vấn đề"],["la mano","bàn tay"],["la moto","xe máy"]],
+["Đuôi giống cái","Từ tận cùng -ción, -sión, -dad, -tad thường là giống cái.",["la estación","nhà ga"],["la universidad","đại học"],["la libertad","tự do"]],
+["Người và động vật","Đổi -o thành -a; sau phụ âm thì thêm -a. Đuôi -ista, -ante thường giữ nguyên, chỉ đổi mạo từ.",["el gato, la gata","mèo đực, mèo cái"],["el doctor, la doctora","bác sĩ"],["el artista, la artista","nghệ sĩ"]],
+["Cặp từ riêng","Một số cặp dùng hai từ khác nhau.",["el hombre, la mujer","đàn ông, phụ nữ"],["el padre, la madre","cha, mẹ"],["el rey, la reina","vua, hoàng hậu"]]],
+q:[["___ sistema","el","la"],["___ televisión","la","el"],["___ foto","la","el"],["___ idioma","el","la"]],
+t:[["Giống cái của «el profesor»","la profesora"],["Giống cái của «el perro»","la perra"],["Giống cái của «el actor»","la actriz"]]}};
+const CHICK=`<svg viewBox="0 0 100 100" role="img" aria-label="Gà con Pío"><g stroke="#4a3200" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M50 16q-10-14 2-10q0-6 6 2q-2 6-8 8" fill="#ffd23f"/><path d="M40 86l-3 10m23-10l3 10" stroke="#e8820c" stroke-width="4"/><ellipse cx="50" cy="52" rx="33" ry="37" fill="#ffd23f"/><path d="M19 52q-16 4-12 18q10 2 17-6M81 52q16 4 12 18q-10 2-17-6" fill="#ffc21a"/><path d="M34 40q5-7 10 0m12 0q5-7 10 0" fill="none"/><path d="M43 48h14l-7 11z" fill="#f58220"/></g><g fill="#ff7b7b"><circle cx="30" cy="51" r="5"/><circle cx="70" cy="51" r="5"/></g></svg>`;
+const coach=t=>el('div',CHICK+`<div class="bubble">${t}</div>`,'coach');
+// Bài 1: [tiêu đề, giải thích, [từ, nghĩa], [thắc mắc, trả lời], [câu hỏi nhanh, đúng, sai, vì sao]]
+const G=[
+["«Giống» của danh từ là gì?","Danh từ là từ chỉ người, vật, việc: sách, bàn, mèo. Trong tiếng Tây Ban Nha, <b>mỗi danh từ được xếp vào một trong hai nhóm</b>: giống đực hoặc giống cái. Đi trước nó là mạo từ <b>el</b> (đực) hoặc <b>la</b> (cái), tạm hiểu như «cái, con» đã xác định.",[["el libro","cuốn sách"],["la mesa","cái bàn"]],[["Cái bàn thì sao lại là «giống cái»?","Đây chỉ là cách phân nhóm của ngữ pháp, không nói cái bàn có giới tính. Bạn không cần tìm lý do, chỉ cần nhớ từ kèm mạo từ."],["Vì sao phải quan tâm?","Vì các từ đi kèm cũng đổi theo giống: el libro rojo, nhưng la mesa roja."]],["Mạo từ của danh từ giống cái là gì?","la","el","La đi với giống cái, el đi với giống đực."]],
+["Đọc thử trước đã","Năm nguyên âm đọc rõ và ổn định: <b>a, e, i, o, u</b> gần như «a, ê, i, ô, u». Chữ <b>h</b> không đọc. <b>ñ</b> gần như «nh». <b>j</b> gần như «kh». <b>ll</b> ở nhiều nơi gần như «d» giọng miền Nam.",[["la niña","bé gái"],["el hijo","con trai"],["la silla","cái ghế"]],[["Đọc chưa chuẩn có sao không?","Không sao. Bấm nghe, đọc theo vài lần, rồi học tiếp."]],["Chữ h trong «hijo» đọc thế nào?","Không đọc","Đọc như h tiếng Việt","H là âm câm, còn j mới đọc gần «kh»."]],
+["Mẹo số 1: nhìn chữ cuối","Đuôi <b>-o</b> thường là giống đực. Đuôi <b>-a</b> thường là giống cái. Mẹo này đúng với rất nhiều từ bạn gặp lúc đầu.",[["el vaso","cái cốc"],["el perro","con chó"],["la casa","ngôi nhà"],["la puerta","cái cửa"]],[["Từ đuôi -e hoặc phụ âm thì sao?","Không đoán chắc được: el coche (ô tô) nhưng la noche (đêm), el papel (giấy) nhưng la flor (hoa). Hãy học thuộc kèm mạo từ."]],["___ cama (cái giường)","la","el","Cama tận cùng -a nên đi với la."]],
+["Mẹo số 2: các «kẻ phá luật»","Vài từ rất hay gặp đi ngược mẹo trên. Câu nhớ vui: <i>«Một ngày (el día), tôi giơ tay (la mano) chỉ bản đồ (el mapa)»</i>.",[["el día","ngày"],["el mapa","bản đồ"],["la mano","bàn tay"],["el problema","vấn đề"],["la foto","bức ảnh"]],[["Sao «foto» đuôi -o mà là giống cái?","Vì là dạng rút gọn của la fotografía. La moto (la motocicleta) cũng vậy."],["Cứ đuôi -ma là giống đực?","Không. El problema, el idioma là đực, nhưng la cama là cái."]],["___ mano","la","el","Mano là ngoại lệ: đuôi -o nhưng là giống cái."]],
+["Mẹo số 3: đuôi dài","Từ tận cùng <b>-ción, -sión, -dad, -tad</b> thường là giống cái.",[["la canción","bài hát"],["la televisión","tivi"],["la ciudad","thành phố"]],[["Dấu trên chữ ó để làm gì?","Để chỉ chỗ nhấn giọng: can-CIÓN."]],["___ universidad","la","el","Đuôi -dad nên là giống cái."]],
+["Người và con vật","Đổi <b>-o thành -a</b>. Từ tận cùng bằng phụ âm như profesor thì <b>thêm -a</b>. Đuôi -ista, -ante thường giữ nguyên, chỉ đổi mạo từ.",[["el niño, la niña","bé trai, bé gái"],["el profesor, la profesora","thầy giáo, cô giáo"],["el artista, la artista","nghệ sĩ"]],[["Có từ nào đổi hẳn không?","Có: el hombre và la mujer, el padre và la madre."]],["Giống cái của «el doctor»","la doctora","la doctor","Sau phụ âm r ta thêm -a."]]];
+const WHY={"___ sistema":"El sistema: đuôi -ma ngoại lệ, giống đực.","___ televisión":"Đuôi -sión là giống cái.","___ foto":"Rút gọn của la fotografía.","___ idioma":"El idioma là giống đực.","___ ventana":"Đuôi -a, giống cái.","___ mapa":"Ngoại lệ: el mapa.","___ canción (bài hát)":"Đuôi -ción là giống cái.","Giống cái của «el niño»":"Đổi -o thành -a."};
+const PIC={libro:'📕',mesa:'🪑',niña:'👧',hijo:'👦',silla:'💺',vaso:'🥛',perro:'🐶',casa:'🏠',puerta:'🚪',día:'☀️',mapa:'🗺️',mano:'✋',problema:'🧩',foto:'📷',canción:'🎵',televisión:'📺',ciudad:'🏙️',niño:'🧒',profesor:'🧑‍🏫',artista:'🧑‍🎨',gato:'🐱',flor:'🌸',árbol:'🌳',pez:'🐟',lápiz:'✏️',coche:'🚗',ventana:'🪟',agua:'💧',amiga:'👭'};
+const pic=w=>{const k=Object.keys(PIC).find(k=>w.split(/[ ,]+/).some(x=>x==k||x==k+'s'||x==k+'es'));return k?PIC[k]:({peces:'🐟',lápices:'✏️',canciones:'🎵',ciudades:'🏙️'}[w.split(' ').pop()]||'💬')};
+const box=(...a)=>'<div class="vis">'+a.map(([i,t])=>`<div><big>${i}</big>${t}</div>`).join('')+'</div>';
+const VIS=[[box(['📕','<b>el</b> libro<br>nhóm đực'],['🪑','<b>la</b> mesa<br>nhóm cái']),box(['🗣️','a · e · i · o · u<br>đọc rõ'],['🤫','chữ <b>h</b><br>im lặng']),box(['🥛','el vas<b>o</b>'],['🏠','la cas<b>a</b>']),box(['☀️✋🗺️','el día, <b>la</b> mano, el mapa']),box(['🎵','-ción, -sión'],['🏙️','-dad, -tad']),box(['👦','el niñ<b>o</b>'],['👧','la niñ<b>a</b>'])],
+[box(['🐶','el perro<br><b>một</b> con'],['🐶🐶🐶','los perros<br><b>nhiều</b> con']),box(['🏠 ➜ 🏘️','cas<b>a</b> + <b>s</b>']),box(['🌸 ➜ 💐','flo<b>r</b> + <b>es</b>']),box(['🐟','pe<b>z</b>'],['🐟🐟🐟','pe<b>ces</b>'])]];
+const G2=[
+["Một và nhiều","Tiếng Việt chỉ cần thêm «những», còn tiếng Tây Ban Nha <b>đổi cả mạo từ lẫn đuôi từ</b>: el → los, la → las.",[["el perro","một con chó"],["los perros","những con chó"]],[["Vì sao không chỉ đổi mạo từ?","Vì mạo từ và danh từ phải cùng số với nhau."]],["Số nhiều của «la» là gì?","las","los","La là giống cái nên đổi thành las."]],
+["Đuôi nguyên âm: thêm -s","Từ tận cùng bằng a, e, i, o, u không nhấn dấu: chỉ cần <b>thêm -s</b>.",[["las casas","những ngôi nhà"],["los libros","những cuốn sách"],["los coches","những chiếc xe"]],[["-s đọc thế nào?","Đọc nhẹ ở cuối từ, đừng bỏ mất."]],["Số nhiều của «gato»","gatos","gatoes","Đuôi nguyên âm chỉ thêm -s."]],
+["Đuôi phụ âm: thêm -es","Từ tận cùng bằng phụ âm thì <b>thêm -es</b>.",[["las flores","những bông hoa"],["los árboles","những cái cây"],["las ciudades","những thành phố"]],[["Từ đã có -s ở cuối thì sao?","Từ nhiều âm tiết, âm cuối không nhấn thì giữ nguyên: el lunes → los lunes."]],["Số nhiều của «papel»","papeles","papels","Phụ âm l nên thêm -es."]],
+["Hai trường hợp đổi chính tả","<b>-z đổi thành -ces</b>. Từ đuôi -ción mất dấu trọng âm: canción → canciones.",[["los peces","những con cá"],["los lápices","những cây bút chì"],["las canciones","những bài hát"]],[["Mất dấu thì đọc có đổi không?","Không, chỗ nhấn giọng vẫn như cũ."]],["Số nhiều của «luz»","luces","luzes","Z đổi thành c rồi thêm -es."]]];
+function guide(i,main,side){const [theory,ex,qs]=L[i],steps=[G,G2][i]||[["Quy tắc cần nhớ",theory,ex,[],[qs[0][0],qs[0][1],qs[0][2],'Xem lại quy tắc ở trên.']]];let done=0;const bar=el('div','<i style="width:0"></i>','bar');
+main.append(coach(`Chào bạn, mình là <b>Pío</b>! Bài này có ${steps.length} ý, cứ cuộn xuống và học thong thả.`),bar);
+steps.forEach(([h,txt,w,faq,[q,a,b,why]],k)=>{const d=el('div',`<h2><span class="num">${k+1}</span>${h}</h2><p>${txt}</p>${(VIS[i]||[])[k]||''}`,'step'),g=el('div','','tiles');
+w.forEach(([es,vi])=>g.append(el('button',`<span>${pic(es)}</span><b>${es} 🔊</b><small>${vi}</small>`,'tile'+(es.startsWith('la')?' f':''),()=>{hush();say(es)})));d.append(g);
+faq.forEach(([x,y])=>d.append(el('details',`<summary>Bạn thắc mắc: ${x}</summary>${y}`)));d.append(el('p',`<b>Thử ngay:</b> ${q}`));const fb=el('div');let ok1=false;
+[[a,1],[b,0]].sort(()=>Math.random()-.5).forEach(([t,ok])=>d.append(el('button',t,'opt',function(){if(ok1)return;fb.innerHTML='';if(!ok){this.classList.add('no');fb.append(coach('Chưa đúng, thử lại nhé. '+why));return}ok1=true;this.classList.add('ok');fb.append(coach('Đúng rồi! '+why));done++;bar.firstChild.style.width=done/steps.length*100+'%';
+if(done==steps.length){save(i,0,3);side.querySelectorAll('.sec')[0].innerHTML=`<b>Phần 1: ${PARTS[0]}</b><br>${stars(3)}`;end.hidden=false}})));d.append(fb);main.append(d)});
+const end=el('div','','step');end.hidden=true;end.append(coach('Bạn đã đi hết bài giảng. Giờ luyện tập cho nhớ nhé!'),el('button','Làm bài tập','pri',()=>open(i,2)));main.append(end)}
+const PARTS=["Bài giảng","Ví dụ và phát âm","Bài tập"],KEY='es-stars';
+let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{};if(!localStorage.getItem(KEY)){const d=JSON.parse(localStorage.getItem('es-done'))||{};for(const i in d)st[i]=[0,0,2]}}catch(e){}
+const app=document.getElementById('app'),stars=n=>`<span class="star">${'★'.repeat(n)}${'☆'.repeat(3-n)}</span>`,sum=i=>(st[i]||[]).reduce((a,b)=>a+(b||0),0),passed=i=>((st[i]||[])[2]||0)>=2;
+function save(i,p,n){st[i]=st[i]||[0,0,0];if(n>(st[i][p]||0)){st[i][p]=n;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}}
+function el(tag,html,cls,fn){const e=document.createElement(tag);e.innerHTML=html||'';if(cls)e.className=cls;if(fn)e.onclick=fn;return e}
+function say(t,lang,end){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang=lang||'es-ES';u.rate=.9;if(end)u.onend=end;speechSynthesis.speak(u)}
+const hush=()=>window.speechSynthesis&&speechSynthesis.cancel();
+function home(){hush();app.className='wrap';app.innerHTML='';const main=el('div','<h1>Lộ trình ngữ pháp cơ bản</h1>','box'),g=el('div','','grid');
+TITLES.forEach((t,i)=>{const b=el('button',`<span><b>Bài ${i+1}</b> ${passed(i)?'✓':''}</span><span>${t}</span><small>${i<L.length?'★ '+sum(i)+'/9':'Sắp có'}</small>`,'card'+(passed(i)?' done':''),()=>open(i,0));b.disabled=i>=L.length;g.append(b)});main.append(g);
+const done=L.filter((_,i)=>passed(i)).length,total=L.reduce((a,_,i)=>a+sum(i),0),next=L.findIndex((_,i)=>!passed(i));
+const side=el('div',`<h2>Tiến độ học</h2><p>Số sao đã đạt: <b>${total}/${L.length*9}</b></p><p>Bài hoàn thành: <b>${done}/${L.length}</b></p><div class="bar"><i style="width:${done/L.length*100}%"></i></div>`,'box');
+if(next>=0)side.append(el('button',`Học tiếp bài ${next+1}`,'pri',()=>open(next,0)));main.prepend(coach(done?`Bạn đã xong ${done} bài. Giỏi lắm!`:'Bắt đầu từ bài 1 nhé, chỉ khoảng 10 phút.'));app.append(main,side)}
+function open(i,part){hush();app.className='wrap les';app.innerHTML='';const [theory,ex,qs]=L[i],m=MORE[i]||{};
+const side=el('div',`<h2>${TITLES[i]}</h2><small>★ ${sum(i)}/9</small>`,'box');PARTS.forEach((n,p)=>side.append(el('button',`<b>Phần ${p+1}: ${n}</b><br>${stars((st[i]||[])[p]||0)}`,'sec'+(p==part?' cur':''),()=>open(i,p))));
+const main=el('div','','box'),nav=el('div','','row'),prev=el('button','‹ Bài trước','',()=>open(i-1,0)),nx=el('button','Bài tiếp ›','',()=>open(i+1,0));prev.disabled=!i;nx.disabled=i>=L.length-1;nav.append(prev,el('b','Bài '+(i+1)),nx);main.append(nav);app.append(side,main);
+if(part==0){guide(i,main,side)}else if(part==1){const all=[...ex,...(m.s||[]).flatMap(s=>s.slice(2))],heard=new Set();main.append(el('p','Bấm từng mục để nghe. Nghe càng nhiều mục càng nhiều sao.'));
+all.forEach(([es,vi],j)=>{const r=el('div');r.append(el('button','🔊 <b>'+es+'</b>','opt',()=>{hush();say(es);heard.add(j);save(i,1,Math.floor(heard.size/all.length*3))}),el('small',vi));main.append(r)})}
+else{let right=0,n=0,num=0;const total=qs.length+(m.q||[]).length+(m.t||[]).length;
+const mark=ok=>{n++;if(ok)right++;res.disabled=n<total};
+[...qs,...(m.q||[])].forEach(([q,...o])=>{const d=el('div',`<p>${++num}. ${q}</p>`);let used=false;o.map((t,j)=>[t,!j]).sort(()=>Math.random()-.5).forEach(([t,ok])=>{const b=el('button',t,'opt',()=>{if(used)return;used=true;d.querySelectorAll('button').forEach(c=>{c.disabled=true;if(c.dataset.ok)c.classList.add('ok')});if(!ok)b.classList.add('no');if(!i&&WHY[q])d.append(el('p','<small>'+WHY[q]+'</small>'));mark(ok)});if(ok)b.dataset.ok=1;d.append(b)});main.append(d)});
+(m.t||[]).forEach(([q,a])=>{const d=el('div',`<p>Gõ đáp án: ${q}</p>`),inp=el('input'),note=el('small'),b=el('button','Kiểm tra','opt',()=>{if(!inp.value.trim())return;const ok=inp.value.trim().toLowerCase().replace(/\s+/g,' ')==a;inp.disabled=b.disabled=true;inp.className=ok?'ok':'no';note.textContent=ok?' Đúng':' Đáp án: '+a;mark(ok)});inp.setAttribute('aria-label',q);d.append(inp,' ',b,note);main.append(d)});
+const out=el('p'),res=el('button','Xem kết quả','pri',()=>{const r=right/total,s=r>=.9?3:r>=.7?2:r>=.4?1:0;save(i,2,s);out.innerHTML=`Đúng ${right}/${total} câu ${stars(s)}. Cần từ 2 sao để hoàn thành bài.`;side.querySelectorAll('.sec')[2].innerHTML=`<b>Phần 3: ${PARTS[2]}</b><br>${stars(st[i][2])}`});res.disabled=true;
+const row=el('div','','row');row.append(res,el('button','Làm lại','',()=>open(i,2)));main.append(row,out)}
+scrollTo(0,0)}
+document.getElementById('home').onclick=home;home();
+</script></body></html>
